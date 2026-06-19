@@ -27,6 +27,7 @@ public class ContactController {
         return "Portfolio Backend System is Online. Access the frontend via Vite on http://localhost:5173";
     }
 
+    // post controller method
     @PostMapping("/api/contact")
     public ResponseEntity<Map<String, Object>> handleContactForm(@Valid @RequestBody ContactMessage message) {
         // Persist the message to H2 Database
